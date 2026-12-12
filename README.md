@@ -1,2 +1,2 @@
 # Zhun-OS
-My Own OS
+My Own OS in C

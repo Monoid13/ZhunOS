@@ -1,2 +1,2 @@
 # Zhun-OS
-My Own OS in C
+My Own OS in C, soon in June 27
